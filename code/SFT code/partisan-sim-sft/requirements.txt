@@ -1,0 +1,4 @@
+torch>=2.6
+transformers>=4.57   # tested with 5.23.0; must include Olmo 3
+peft
+tokenizers            # only needed for tests/make_toy.py

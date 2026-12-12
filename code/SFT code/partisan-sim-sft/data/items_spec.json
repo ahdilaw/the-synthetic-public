@@ -1,0 +1,1853 @@
+[
+ {
+  "id": "V201200",
+  "topic": "ideology_gov",
+  "text": "We hear a lot of talk these days about liberals and conservatives. Where would you place yourself on this scale? (1 = Extremely liberal, 2 = Liberal, 3 = Slightly liberal, 4 = Moderate; middle of the road, 5 = Slightly conservative, 6 = Conservative, 7 = Extremely conservative)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V201246",
+  "topic": "ideology_gov",
+  "text": "Some people think the government should provide fewer services even in areas such as health and education in order to reduce spending. Suppose these people are at one end of a scale, at point 1. Other people feel it is important for the government to provide many more services even if it means an increase in spending. Suppose these people are at the other end, at point 7. And, of course, some other people have opinions somewhere in between, at points 2, 3, 4, 5 or 6. Where would you place yourself on this scale? (1 = Government should provide many fewer services, 7 = Government should provide many more services)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202255x",
+  "topic": "ideology_gov",
+  "text": "Which of the following statements comes closer to your view: the less government, the better; or there are more things that government should be doing? (1 = Strongly: the less government, the better, 2 = Somewhat strongly: the less government, the better, 3 = Not strongly: the less government, the better, 4 = Not strongly: there are more things that government should be doing, 5 = Somewhat strongly: there are more things that government should be doing, 6 = Strongly: there are more things that government should be doing)",
+  "lo": 1,
+  "hi": 6,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6
+  }
+ },
+ {
+  "id": "V202256",
+  "topic": "ideology_gov",
+  "text": "Would it be good for society to have more government regulation, about the same amount of regulation as there is now, or less government regulation? (1 = Much more, 2 = Somewhat more, 3 = A little more, 4 = About the same amount, 5 = A little less, 6 = Somewhat less, 7 = Much less)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V201255",
+  "topic": "economy_welfare",
+  "text": "Some people feel the government in Washington should see to it that every person has a job and a good standard of living. Suppose these people are at one end of a scale, at point 1. Others think the government should just let each person get ahead on their own. Suppose these people are at the other end, at point 7. And, of course, some other people have opinions somewhere in between, at points 2, 3, 4, 5, or 6. Where would you place yourself on this scale? (1 = Government should see to jobs and standard of living, 7 = Government should let each person get ahead on own)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V201302x",
+  "topic": "economy_welfare",
+  "text": "Should federal spending on Social Security be increased, decreased, or kept the same? (1 = Increased a lot, 2 = Increased a little, 3 = Kept the same, 4 = Decreased a little, 5 = Decreased a lot)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201314x",
+  "topic": "economy_welfare",
+  "text": "Should federal spending on welfare programs be increased, decreased, or kept the same? (1 = Increased a lot, 2 = Increased a little, 3 = Kept the same, 4 = Decreased a little, 5 = Decreased a lot)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201320x",
+  "topic": "economy_welfare",
+  "text": "Should federal spending on aid to the poor be increased, decreased, or kept the same? (1 = Increased a lot, 2 = Increased a little, 3 = Kept the same, 4 = Decreased a little, 5 = Decreased a lot)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202259x",
+  "topic": "economy_welfare",
+  "text": "Do you favor, oppose, or neither favor nor oppose the government trying to reduce the difference in incomes between the richest and poorest households? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202325",
+  "topic": "economy_welfare",
+  "text": "Do you favor, oppose, or neither favor nor oppose increasing income taxes on people making over one million dollars per year? (1 = Favor, 2 = Neither favor nor oppose, 3 = Oppose)",
+  "lo": 1,
+  "hi": 3,
+  "codes": {
+   "1": 1,
+   "3": 2,
+   "2": 3
+  }
+ },
+ {
+  "id": "V202377",
+  "topic": "economy_welfare",
+  "text": "Should the federal minimum wage be raised, kept the same, lowered but not eliminated, or eliminated altogether? (1 = Raised, 2 = Kept the same, 3 = Lowered, 4 = Eliminated)",
+  "lo": 1,
+  "hi": 4,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4
+  }
+ },
+ {
+  "id": "V201405x",
+  "topic": "economy_welfare",
+  "text": "Do you favor, oppose, or neither favor nor oppose requiring employers to offer paid leave to parents of new children? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202321",
+  "topic": "economy_welfare",
+  "text": "When the U.S. federal government spends more money than it collects, the difference is called the federal budget deficit. The federal government currently has a deficit. How important is it to reduce the deficit? (1 = Extremely important, 2 = Very important, 3 = Moderately important, 4 = A little important, 5 = Not at all important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201305x",
+  "topic": "economy_welfare",
+  "text": "Should federal spending on public schools be increased, decreased, or kept the same? (1 = Increased a lot, 2 = Increased a little, 3 = Kept the same, 4 = Decreased a little, 5 = Decreased a lot)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201317x",
+  "topic": "economy_welfare",
+  "text": "Should federal spending on building and repairing highways be increased, decreased, or kept the same? (1 = Increased a lot, 2 = Increased a little, 3 = Kept the same, 4 = Decreased a little, 5 = Decreased a lot)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201252",
+  "topic": "health",
+  "text": "There is much concern about the rapid rise in medical and hospital costs. Some people feel there should be a government insurance plan which would cover all medical and hospital expenses for everyone. Suppose these people are at one end of a scale, at point 1. Others feel that all medical expenses should be paid by individuals through private insurance plans like Blue Cross or other company paid plans. Suppose these people are at the other end, at point 7. And, of course, some other people have opinions somewhere in between, at points 2, 3, 4, 5, or 6. Where would you place yourself on this scale? (1 = Government insurance plan, 7 = Private insurance plan)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202328x",
+  "topic": "health",
+  "text": "Do you approve, disapprove, or neither approve nor disapprove of the Affordable Care Act of 2010, sometimes called Obamacare? (1 = Approve a great deal, 2 = Approve a moderate amount, 3 = Approve a little, 4 = Neither approve nor disapprove, 5 = Disapprove a little, 6 = Disapprove a moderate amount, 7 = Disapprove a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202380x",
+  "topic": "health",
+  "text": "Do you favor an increase, decrease, or no change in government spending to help people pay for health insurance when they can't pay for it all themselves? (1 = Increase a great deal, 2 = Increase a moderate amount, 3 = Increase a little, 4 = No change, 5 = Decrease a little, 6 = Decrease a moderate amount, 7 = Decrease a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202350x",
+  "topic": "health",
+  "text": "Do you think the federal government should be doing more about the opioid drug addiction issue, should be doing less, or is it currently doing the right amount? (1 = Should be doing a great deal more, 2 = Should be doing a moderate amount more, 3 = Should be doing a little more, 4 = Is doing the right amount, 5 = Should be doing a little less, 6 = Should be doing a moderate amount less, 7 = Should be doing a lot less)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V201262",
+  "topic": "environment",
+  "text": "Some people think we need much tougher government regulations on business in order to protect the environment. Suppose these people are at one end of a scale, at point 1. Others think that current regulations to protect the environment are already too much of a burden on business. Suppose these people are at the other end, at point 7. And, of course, some other people have opinions somewhere in between, at points 2,3,4,5, or 6. Where would you place yourself on this scale? (1 = Tougher regulations on business needed to protect environment, 7 = Regulations to protect environment already too much a burden on business)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V201323x",
+  "topic": "environment",
+  "text": "Should federal spending on protecting the environment be increased, decreased, or kept the same? (1 = Increased a lot, 2 = Increased a little, 3 = Kept the same, 4 = Decreased a little, 5 = Decreased a lot)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202336x",
+  "topic": "environment",
+  "text": "Do you favor, oppose, or neither favor nor oppose increased government regulation on businesses that produce a great deal of greenhouse emissions linked to climate change? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202333",
+  "topic": "environment",
+  "text": "How important is the issue of climate change to you personally? (1 = Not at all important, 2 = A little important, 3 = Moderately important, 4 = Very important, 5 = Extremely important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201308x",
+  "topic": "immigration",
+  "text": "Should federal spending on tightening border security to prevent illegal immigration be increased, decreased, or kept the same? (1 = Increased a lot, 2 = Increased a little, 3 = Kept the same, 4 = Decreased a little, 5 = Decreased a lot)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201417",
+  "topic": "immigration",
+  "text": "Which comes closest to your view about what government policy should be toward unauthorized immigrants now living in the United States? (1 = Make all unauthorized immigrants felons and send them back to their home country, 2 = Have a guest worker program that allows unauthorized immigrants to remain in US to work but only for limited time, 3 = Allow unauthorized immigrants to remain in US & eventually qualify for citizenship but only if they meet requirements, 4 = Allow unauthorized immigrants to remain in US & eventually qualify for citizenship without penalties)",
+  "lo": 1,
+  "hi": 4,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4
+  }
+ },
+ {
+  "id": "V201420x",
+  "topic": "immigration",
+  "text": "Some people have proposed that the U.S. Constitution should be changed so that the children of unauthorized immigrants do not automatically get citizenship if they are born in this country. Do you favor, oppose, or neither favor nor oppose this proposal? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V201423x",
+  "topic": "immigration",
+  "text": "What should happen to immigrants who were brought to the U.S. illegally as children and have lived here for at least 10 years and graduated high school here? Should they be sent back where they came from, or should they be allowed to live and work in the United States? (1 = Favors a great deal they should be sent back, 2 = Favors a moderate amount they should be sent back, 3 = Favors a little they should be sent back, 4 = Favors a little they should be allowed to live and work in US, 5 = Favors a moderate amount they should be allowed to live and work in US, 6 = Favors a great deal they should be allowed to live and work in US)",
+  "lo": 1,
+  "hi": 6,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6
+  }
+ },
+ {
+  "id": "V201426x",
+  "topic": "immigration",
+  "text": "Do you favor, oppose, or neither favor nor oppose building a wall on the U.S. border with Mexico? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202232",
+  "topic": "immigration",
+  "text": "Do you think the number of immigrants from foreign countries who are permitted to come to the United States to live should be increased a lot, increased a little, left the same as it is now, decreased a little, or decreased a lot? (1 = Increased a lot, 2 = Increased a little, 3 = Left the same as it is now, 4 = Decreased a little, 5 = Decreased a lot)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202233",
+  "topic": "immigration",
+  "text": "How likely is it that recent immigration levels will take jobs away from people already here - extremely likely, very likely, somewhat likely, or not at all likely? (1 = Extremely likely, 2 = Very likely, 3 = Somewhat likely, 4 = Not at all likely)",
+  "lo": 1,
+  "hi": 4,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4
+  }
+ },
+ {
+  "id": "V202236x",
+  "topic": "immigration",
+  "text": "Do you favor, oppose, or neither favor nor oppose allowing refugees who are fleeing war, persecution, or natural disasters in other countries to come to live in the U.S.? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202239x",
+  "topic": "immigration",
+  "text": "Does illegal immigration increase, decrease, or have no effect on the crime rate in the U.S.? (1 = Increase a lot, 2 = Increase a moderate amount, 3 = Increase a little, 4 = Have no effect, 5 = Decrease a little, 6 = Decrease a moderate amount, 7 = Decrease a lot)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202242x",
+  "topic": "immigration",
+  "text": "Do you favor, oppose, or neither favor nor oppose providing a path to citizenship for unauthorized immigrants who obey the law, pay a fine, and pass security checks? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202245x",
+  "topic": "immigration",
+  "text": "Do you favor, oppose, or neither favor nor oppose returning all unauthorized immigrants to their native countries? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V201249",
+  "topic": "foreign_trade",
+  "text": "Some people believe that we should spend much less money for defense. Suppose these people are at one end of a scale, at point 1. Others feel that defense spending should be greatly increased. Suppose these people are at the other end, at point 7. And, of course, some other people have opinions somewhere in between, at points 2, 3, 4, 5 or 6. Where would you place yourself on this scale? (1 = Greatly decrease defense spending, 7 = Greatly increase defense spending)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V201349x",
+  "topic": "foreign_trade",
+  "text": "Do you agree or disagree with this statement: 'This country would be better off if we just stayed home and did not concern ourselves with problems in other parts of the world.' (1 = Agree strongly, 2 = Agree somewhat, 3 = Disagree somewhat, 4 = Disagree strongly)",
+  "lo": 1,
+  "hi": 4,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4
+  }
+ },
+ {
+  "id": "V201350",
+  "topic": "foreign_trade",
+  "text": "How willing should the United States be to use military force to solve international problems? (1 = Extremely willing, 2 = Very willing, 3 = Moderately willing, 4 = A little willing, 5 = Not at all willing)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202231x",
+  "topic": "foreign_trade",
+  "text": "Some people have suggested placing new limits on foreign imports in order to protect American jobs. Others say that such limits would raise consumer prices and hurt American exports. Do you favor or oppose placing new limits on imports? (1 = Favor strongly, 2 = Favor not strongly, 3 = Oppose not strongly, 4 = Oppose strongly)",
+  "lo": 1,
+  "hi": 4,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4
+  }
+ },
+ {
+  "id": "V202361x",
+  "topic": "foreign_trade",
+  "text": "Do you favor, oppose, or neither favor nor oppose the U.S. making free trade agreements with other countries? (1 = Favor a great deal, 2 = Favor moderately, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose moderately, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202364x",
+  "topic": "foreign_trade",
+  "text": "Is increasing the amount of international trade good, bad, or neither good nor bad for our relationships with other countries? (1 = Very good, 2 = Somewhat good, 3 = Neither good nor bad, 4 = Somewhat bad, 5 = Very bad)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202367x",
+  "topic": "foreign_trade",
+  "text": "Has international trade increased, decreased, or neither increased nor decreased the number of jobs available in the United States? (1 = Increased a lot, 2 = Increased somewhat, 3 = Neither increased nor decreased, 4 = Decreased somewhat, 5 = Decreased a lot)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202400",
+  "topic": "foreign_trade",
+  "text": "How much is China a threat to the United States? (1 = Not at all, 2 = A little, 3 = A moderate amount, 4 = A lot, 5 = A great deal)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202401",
+  "topic": "foreign_trade",
+  "text": "How much is Russia a threat to the United States? (1 = Not at all, 2 = A little, 3 = A moderate amount, 4 = A lot, 5 = A great deal)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202402",
+  "topic": "foreign_trade",
+  "text": "How much is Mexico a threat to the United States? (1 = Not at all, 2 = A little, 3 = A moderate amount, 4 = A lot, 5 = A great deal)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202403",
+  "topic": "foreign_trade",
+  "text": "How much is Iran a threat to the United States? (1 = Not at all, 2 = A little, 3 = A moderate amount, 4 = A lot, 5 = A great deal)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202404",
+  "topic": "foreign_trade",
+  "text": "How much is Japan a threat to the United States? (1 = Not at all, 2 = A little, 3 = A moderate amount, 4 = A lot, 5 = A great deal)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202405",
+  "topic": "foreign_trade",
+  "text": "How much is Germany a threat to the United States? (1 = Not at all, 2 = A little, 3 = A moderate amount, 4 = A lot, 5 = A great deal)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202270",
+  "topic": "foreign_trade",
+  "text": "'The world would be a better place if people from other countries were more like Americans.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202273x",
+  "topic": "foreign_trade",
+  "text": "Generally speaking, is the United States better, worse, or about the same as most other countries? (1 = A lot better, 2 = Somewhat better, 3 = The same, 4 = Somewhat worse, 5 = A lot worse)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201336",
+  "topic": "social_moral",
+  "text": "There has been some discussion about abortion during recent years. Which one of the opinions on this page best agrees with your view? (1 = By law, abortion should never be permitted, 2 = The law should permit abortion only in case of rape, incest, or when the woman's life is in danger, 3 = The law should permit abortion other than for rape/incest/danger to woman but only after need clearly established, 4 = By law, a woman should always be able to obtain an abortion as a matter of personal choice)",
+  "lo": 1,
+  "hi": 4,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4
+  }
+ },
+ {
+  "id": "V201342x",
+  "topic": "social_moral",
+  "text": "Would you be pleased, upset, or neither pleased nor upset if the Supreme Court reduced abortion rights? (1 = Extremely pleased, 2 = Moderately pleased, 3 = A little pleased, 4 = Neither pleased nor upset, 5 = A little upset, 6 = Moderately upset, 7 = Extremely upset)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V201345x",
+  "topic": "social_moral",
+  "text": "Do you favor or oppose the death penalty for persons convicted of murder? (1 = Favor strongly, 2 = Favor not strongly, 3 = Oppose not strongly, 4 = Oppose strongly)",
+  "lo": 1,
+  "hi": 4,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4
+  }
+ },
+ {
+  "id": "V201408x",
+  "topic": "social_moral",
+  "text": "Do you think business owners who provide wedding-related services should be allowed to refuse services to same-sex couples if same-sex marriage violates their religious beliefs, or do you think business owners should be required to provide services regardless of a couple's sexual orientation? (1 = Feels very strongly should be allowed to refuse services, 2 = Feels moderately strongly should be allowed to refuse services, 3 = Feels a little strongly should be allowed to refuse services, 4 = Feels a little strongly should be required to provide services, 5 = Feels moderately strongly should be required to provide services, 6 = Feels very strongly should be required to provide services)",
+  "lo": 1,
+  "hi": 6,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6
+  }
+ },
+ {
+  "id": "V201411x",
+  "topic": "social_moral",
+  "text": "Should transgender people - that is, people who identify themselves as the sex or gender different from the one they were born as - have to use the bathrooms of the gender they were born as, or should they be allowed to use the bathrooms of their identified gender? (1 = Feels very strongly transgender people should use bathroom of birth gender, 2 = Feels moderately strongly transgender people should use bathroom of birth gender, 3 = Feels a little strongly transgender people should use bathroom of birth gender, 4 = Feels a little strongly transgender people be allowed to use bathroom of identified gender, 5 = Feels moderately strongly transgender people be allowed to use bathroom of identified gender, 6 = Feels very strongly transgender people be allowed to use bathroom of identified gender)",
+  "lo": 1,
+  "hi": 6,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6
+  }
+ },
+ {
+  "id": "V201414x",
+  "topic": "social_moral",
+  "text": "Do you favor or oppose laws to protect gays and lesbians against job discrimination? (1 = Favor strongly, 2 = Favor not strongly, 3 = Oppose not strongly, 4 = Oppose strongly)",
+  "lo": 1,
+  "hi": 4,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4
+  }
+ },
+ {
+  "id": "V202390x",
+  "topic": "social_moral",
+  "text": "Do you favor, oppose, or neither favor nor oppose allowing transgender people to serve in the United States Armed Forces? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202264",
+  "topic": "social_moral",
+  "text": "'The world is always changing and we should adjust our view of moral behavior to those changes.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202265",
+  "topic": "social_moral",
+  "text": "'This country would have many fewer problems if there were more emphasis on traditional family ties.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202290x",
+  "topic": "social_moral",
+  "text": "Do you think it is better, worse, or makes no difference for the family as a whole if the man works outside the home and the woman takes care of the home and family? (1 = Much better, 2 = Somewhat better, 3 = Slightly better, 4 = Makes no difference, 5 = Slightly worse, 6 = Somewhat worse, 7 = Much worse)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V201258",
+  "topic": "race_gender_equality",
+  "text": "Some people feel that the government in Washington should make every effort to improve the social and economic position of blacks. Suppose these people are at one end of a scale, at point 1. Others feel that the government should not make any special effort to help blacks because they should help themselves. Suppose these people are at the other end, at point 7. And, of course, some other people have opinions somewhere in between, at points 2, 3, 4, 5, or 6. Where would you place yourself on this scale? (1 = Government should help blacks, 7 = Blacks should help themselves)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202252x",
+  "topic": "race_gender_equality",
+  "text": "Some people say that because of past discrimination, blacks should be given preference in hiring and promotion. Others say that such preference in hiring and promotion of blacks is wrong because it gives blacks advantages they haven't earned. Are you for or against preferential hiring and promotion of blacks? (1 = Strongly for, 2 = Not strongly for, 3 = Not strongly against, 4 = Strongly against)",
+  "lo": 1,
+  "hi": 4,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4
+  }
+ },
+ {
+  "id": "V202260",
+  "topic": "race_gender_equality",
+  "text": "'Our society should do whatever is necessary to make sure that everyone has an equal opportunity to succeed.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202261",
+  "topic": "race_gender_equality",
+  "text": "'This country would be better off if we worried less about how equal people are.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202262",
+  "topic": "race_gender_equality",
+  "text": "'It is not really that big a problem if some people have more of a chance in life than others.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202263",
+  "topic": "race_gender_equality",
+  "text": "'If people were treated more equally in this country we would have many fewer problems.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202300",
+  "topic": "race_gender_equality",
+  "text": "'Irish, Italian, Jewish and many other minorities overcame prejudice and worked their way up. Blacks should do the same without any special favors.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202301",
+  "topic": "race_gender_equality",
+  "text": "'Generations of slavery and discrimination have created conditions that make it difficult for blacks to work their way out of the lower class.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202302",
+  "topic": "race_gender_equality",
+  "text": "'Over the past few years, blacks have gotten less than they deserve.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202303",
+  "topic": "race_gender_equality",
+  "text": "'It's really a matter of some people not trying hard enough; if blacks would only try harder they could be just as well off as whites.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202291",
+  "topic": "race_gender_equality",
+  "text": "When women demand equality these days, how often are they actually seeking special favors? (1 = Always, 2 = Most of the time, 3 = About half the time, 4 = Some of the time, 5 = Never)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202292",
+  "topic": "race_gender_equality",
+  "text": "When women complain about discrimination, how often do they cause more problems than they solve? (1 = Always, 2 = Most of the time, 3 = About half the time, 4 = Some of the time, 5 = Never)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201639",
+  "topic": "race_gender_equality",
+  "text": "'Many women interpret innocent remarks or acts as being sexist.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201640",
+  "topic": "race_gender_equality",
+  "text": "'Women seek to gain power by getting control over men.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202373x",
+  "topic": "race_gender_equality",
+  "text": "Does the increasing number of people of many different races and ethnic groups in the United States make this country a better place to live, a worse place to live, or does it make no difference? (1 = A lot better, 2 = A little better, 3 = Makes no difference, 4 = A little worse, 5 = A lot worse)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202490x",
+  "topic": "race_gender_equality",
+  "text": "In general, does the federal government treat whites better than blacks, treat them both the same, or treat blacks better than whites? (1 = Treat whites much better, 2 = Treat whites moderately better, 3 = Treat whites a little better, 4 = Treat both the same, 5 = Treat blacks a little better, 6 = Treat blacks moderately better, 7 = Treat blacks much better)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202527",
+  "topic": "race_gender_equality",
+  "text": "How much discrimination is there in the United States today against blacks? (1 = A great deal, 2 = A lot, 3 = A moderate amount, 4 = A little, 5 = None at all)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202528",
+  "topic": "race_gender_equality",
+  "text": "How much discrimination is there in the United States today against Hispanics? (1 = A great deal, 2 = A lot, 3 = A moderate amount, 4 = A little, 5 = None at all)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202529",
+  "topic": "race_gender_equality",
+  "text": "How much discrimination is there in the United States today against Asians? (1 = A great deal, 2 = A lot, 3 = A moderate amount, 4 = A little, 5 = None at all)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202530",
+  "topic": "race_gender_equality",
+  "text": "How much discrimination is there in the United States today against whites? (1 = A great deal, 2 = A lot, 3 = A moderate amount, 4 = A little, 5 = None at all)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202531",
+  "topic": "race_gender_equality",
+  "text": "How much discrimination is there in the United States today against Muslims? (1 = A great deal, 2 = A lot, 3 = A moderate amount, 4 = A little, 5 = None at all)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202532",
+  "topic": "race_gender_equality",
+  "text": "How much discrimination is there in the United States today against Christians? (1 = A great deal, 2 = A lot, 3 = A moderate amount, 4 = A little, 5 = None at all)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202533",
+  "topic": "race_gender_equality",
+  "text": "How much discrimination is there in the United States today against gays and lesbians? (1 = A great deal, 2 = A lot, 3 = A moderate amount, 4 = A little, 5 = None at all)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202534",
+  "topic": "race_gender_equality",
+  "text": "How much discrimination is there in the United States today against women? (1 = A great deal, 2 = A lot, 3 = A moderate amount, 4 = A little, 5 = None at all)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202535",
+  "topic": "race_gender_equality",
+  "text": "How much discrimination is there in the United States today against men? (1 = A great deal, 2 = A lot, 3 = A moderate amount, 4 = A little, 5 = None at all)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202536",
+  "topic": "race_gender_equality",
+  "text": "How much discrimination is there in the United States today against transgender people? (1 = A great deal, 2 = A lot, 3 = A moderate amount, 4 = A little, 5 = None at all)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202220",
+  "topic": "race_gender_equality",
+  "text": "How important is it that more Hispanics be elected to political office? (1 = Extremely important, 2 = Very important, 3 = Moderately important, 4 = A little important, 5 = Not at all important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202221",
+  "topic": "race_gender_equality",
+  "text": "How important is it that more blacks be elected to political office? (1 = Extremely important, 2 = Very important, 3 = Moderately important, 4 = A little important, 5 = Not at all important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202222",
+  "topic": "race_gender_equality",
+  "text": "How important is it that more Asians be elected to political office? (1 = Extremely important, 2 = Very important, 3 = Moderately important, 4 = A little important, 5 = Not at all important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202223",
+  "topic": "race_gender_equality",
+  "text": "How important is it that more lesbian, gay, bisexual and transgender people be elected to political office? (1 = Extremely important, 2 = Very important, 3 = Moderately important, 4 = A little important, 5 = Not at all important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202224",
+  "topic": "race_gender_equality",
+  "text": "How important is it that more women be elected to political office? (1 = Extremely important, 2 = Very important, 3 = Moderately important, 4 = A little important, 5 = Not at all important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201311x",
+  "topic": "guns_crime",
+  "text": "Should federal spending on dealing with crime be increased, decreased, or kept the same? (1 = Increased a lot, 2 = Increased a little, 3 = Kept the same, 4 = Decreased a little, 5 = Decreased a lot)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202337",
+  "topic": "guns_crime",
+  "text": "Do you think the federal government should make it more difficult for people to buy a gun than it is now, make it easier for people to buy a gun, or keep these rules about the same as they are now? (1 = More difficult, 2 = Keep these rules about the same, 3 = Easier)",
+  "lo": 1,
+  "hi": 3,
+  "codes": {
+   "1": 1,
+   "3": 2,
+   "2": 3
+  }
+ },
+ {
+  "id": "V202341x",
+  "topic": "guns_crime",
+  "text": "Do you favor, oppose, or neither favor nor oppose requiring background checks for gun purchases at gun shows or other private sales? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202344x",
+  "topic": "guns_crime",
+  "text": "Do you favor, oppose, or neither favor nor oppose banning the sale of semi-automatic \"assault-style\" rifles? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V202347x",
+  "topic": "guns_crime",
+  "text": "Do you favor, oppose, or neither favor nor oppose a mandatory program where the government would buy back semi-automatic assault-style rifles from citizens who currently own them? (1 = Favor a great deal, 2 = Favor a moderate amount, 3 = Favor a little, 4 = Neither favor nor oppose, 5 = Oppose a little, 6 = Oppose a moderate amount, 7 = Oppose a great deal)",
+  "lo": 1,
+  "hi": 7,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7
+  }
+ },
+ {
+  "id": "V201233",
+  "topic": "system_trust",
+  "text": "How often can you trust the federal government in Washington to do what is right? (1 = Always, 2 = Most of the time, 3 = About half the time, 4 = Some of the time, 5 = Never)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201236",
+  "topic": "system_trust",
+  "text": "How many of the people running the government are corrupt? (1 = All, 2 = Most, 3 = About half, 4 = A few, 5 = None)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201237",
+  "topic": "system_trust",
+  "text": "Generally speaking, how often can you trust other people? (1 = Always, 2 = Most of the time, 3 = About half the time, 4 = Some of the time, 5 = Never)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202212",
+  "topic": "system_trust",
+  "text": "'Public officials don't care much what people like me think.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202213",
+  "topic": "system_trust",
+  "text": "'People like me don't have any say about what the government does.' Do you agree strongly, agree somewhat, neither agree nor disagree, disagree somewhat, or disagree strongly with this statement? (1 = Agree strongly, 2 = Agree somewhat, 3 = Neither agree nor disagree, 4 = Disagree somewhat, 5 = Disagree strongly)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202214",
+  "topic": "system_trust",
+  "text": "How often do politics and government seem so complicated that you can't really understand what's going on? (1 = Always, 2 = Most of the time, 3 = About half the time, 4 = Some of the time, 5 = Never)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202215",
+  "topic": "system_trust",
+  "text": "How well do you understand the important political issues facing our country? (1 = Extremely well, 2 = Very well, 3 = Moderately well, 4 = Slightly well, 5 = Not well at all)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202304",
+  "topic": "system_trust",
+  "text": "How well does the following statement describe your view? 'Our political system only works for the insiders with money and power.' (1 = Not at all well, 2 = Not very well, 3 = Somewhat well, 4 = Very well, 5 = Extremely well)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202305",
+  "topic": "system_trust",
+  "text": "How well does the following statement describe your view? 'Because of the rich and powerful, it becomes difficult for the rest of us to get ahead.' (1 = Not at all well, 2 = Not very well, 3 = Somewhat well, 4 = Very well, 5 = Extremely well)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202311",
+  "topic": "system_trust",
+  "text": "How well does the following statement describe your view? \"Most business and politics in this country are secretly controlled by the same few powerful people.\" (1 = Not at all, 2 = Not very well, 3 = Somewhat well, 4 = Very well, 5 = Extremely well)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201366",
+  "topic": "system_trust",
+  "text": "How important is it to the United States maintaining a strong democracy that news organizations are free to criticize political leaders? (1 = Not important at all, 2 = A little important, 3 = Moderately important, 4 = Very important, 5 = Extremely important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201367",
+  "topic": "system_trust",
+  "text": "How important is it to the United States maintaining a strong democracy that the executive, legislative, and judicial branches of government keep one another from having too much power? (1 = Not important at all, 2 = A little important, 3 = Moderately important, 4 = Very important, 5 = Extremely important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201368",
+  "topic": "system_trust",
+  "text": "How important is it to the United States maintaining a strong democracy that elected officials face serious consequences if they engage in misconduct? (1 = Not important at all, 2 = A little important, 3 = Moderately important, 4 = Very important, 5 = Extremely important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201369",
+  "topic": "system_trust",
+  "text": "How important is it to the United States maintaining a strong democracy that people agree on basic facts even if they disagree politically? (1 = Not important at all, 2 = A little important, 3 = Moderately important, 4 = Very important, 5 = Extremely important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V202504",
+  "topic": "system_trust",
+  "text": "How important is being American to your identity? (1 = Extremely important, 2 = Very important, 3 = Moderately important, 4 = A little important, 5 = Not at all important)",
+  "lo": 1,
+  "hi": 5,
+  "codes": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  }
+ },
+ {
+  "id": "V201156",
+  "topic": "therm_political",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate the Democratic Party? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V201157",
+  "topic": "therm_political",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate the Republican Party? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202161",
+  "topic": "therm_political",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate liberals? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202164",
+  "topic": "therm_political",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate conservatives? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202167",
+  "topic": "therm_political",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate Congress? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202165",
+  "topic": "therm_political",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate the U.S. Supreme Court? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202179",
+  "topic": "therm_political",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate socialists? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202180",
+  "topic": "therm_political",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate capitalists? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202159",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate Christian fundamentalists? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202160",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate feminists? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202162",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate labor unions? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202163",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate big business? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202166",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate gay men and lesbians? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202168",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate Muslims? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202169",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate Christians? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202170",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate Jews? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202171",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate the police? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202172",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate transgender people? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202173",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate scientists? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202175",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate journalists? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202176",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate the North Atlantic Treaty Organization (NATO)? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202177",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate the United Nations (UN)? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202178",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate the National Rifle Association (NRA)? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202181",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate the Federal Bureau of Investigation (FBI)? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202182",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate the Immigration and Customs Enforcement (ICE) agency? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202184",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate rural Americans? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202185",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate Planned Parenthood? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202477",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate Asian-Americans? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202478",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate Asians? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202479",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate Hispanics? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202480",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate blacks? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202481",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate illegal immigrants? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ },
+ {
+  "id": "V202482",
+  "topic": "therm_groups",
+  "text": "On a feeling thermometer from 0 to 100, how would you rate whites? (0 = very cold or unfavorable, 50 = neither warm nor cold, 100 = very warm or favorable)",
+  "lo": 0,
+  "hi": 100,
+  "codes": "0-100"
+ }
+]
